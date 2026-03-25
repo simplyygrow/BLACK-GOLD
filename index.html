@@ -1,0 +1,1047 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Black Gold — Marketing Plan 2025–26</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Outfit:wght@300;400;500;600;700&family=Bebas+Neue&display=swap" rel="stylesheet"/>
+<style>
+:root {
+  --cream:      #FAF7F2;
+  --cream2:     #F3EDE2;
+  --cream3:     #EDE4D4;
+  --gold:       #B8860B;
+  --gold-light: #D4A017;
+  --gold-pale:  #FDF3D0;
+  --gold-border:#E8C84A;
+  --red:        #9B1B1B;
+  --charcoal:   #1C1C1C;
+  --ink:        #2D2418;
+  --smoke:      #6B5E4E;
+  --mist:       #9E8E7A;
+  --white:      #FFFFFF;
+  --shadow:     rgba(45,36,24,0.10);
+  --shadow-md:  rgba(45,36,24,0.16);
+}
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+
+body{
+  background:var(--cream);
+  color:var(--ink);
+  font-family:'Outfit',sans-serif;
+  font-weight:400;
+  line-height:1.65;
+  overflow-x:hidden;
+}
+
+::-webkit-scrollbar{width:5px}
+::-webkit-scrollbar-track{background:var(--cream2)}
+::-webkit-scrollbar-thumb{background:var(--gold);border-radius:3px}
+
+/* ── PATTERN BG ── */
+body::before{
+  content:'';
+  position:fixed;inset:0;pointer-events:none;z-index:0;
+  background-image:
+    radial-gradient(circle at 15% 20%, rgba(184,134,11,0.07) 0%, transparent 50%),
+    radial-gradient(circle at 85% 80%, rgba(155,27,27,0.05) 0%, transparent 50%);
+}
+
+/* ── NAV ── */
+nav{
+  position:sticky;top:0;z-index:200;
+  background:rgba(250,247,242,0.92);
+  backdrop-filter:blur(20px);
+  border-bottom:1px solid var(--cream3);
+  box-shadow:0 2px 20px var(--shadow);
+  display:flex;align-items:center;
+  padding:0 48px;gap:4px;
+  overflow-x:auto;scrollbar-width:none;
+}
+nav::-webkit-scrollbar{display:none}
+.nav-brand{
+  display:flex;align-items:center;gap(10px);
+  padding:14px 24px 14px 0;
+  border-right:1.5px solid var(--cream3);
+  margin-right:8px;white-space:nowrap;flex-shrink:0;
+}
+.nav-brand-name{
+  font-family:'Bebas Neue',sans-serif;
+  font-size:22px;letter-spacing:4px;
+  color:var(--gold);
+}
+.nav-brand-sub{
+  font-size:9px;letter-spacing:3px;text-transform:uppercase;
+  color:var(--mist);display:block;margin-top:-2px;
+}
+nav a{
+  font-size:10px;letter-spacing:2px;text-transform:uppercase;
+  font-weight:500;color:var(--smoke);text-decoration:none;
+  padding:18px 12px;white-space:nowrap;transition:color .2s;
+}
+nav a:hover{color:var(--gold)}
+
+/* ── HERO ── */
+.hero{
+  min-height:100vh;
+  background: linear-gradient(160deg, var(--cream) 0%, var(--cream2) 50%, #EDE0C4 100%);
+  display:flex;flex-direction:column;
+  justify-content:center;align-items:center;
+  text-align:center;padding:80px 24px;
+  position:relative;overflow:hidden;
+}
+.hero-ornament{
+  position:absolute;
+  font-size:320px;font-family:'Cormorant Garamond',serif;
+  color:rgba(184,134,11,0.06);font-weight:700;
+  top:50%;transform:translateY(-50%);
+  letter-spacing:-20px;user-select:none;pointer-events:none;
+  white-space:nowrap;
+}
+.hero-top-tag{
+  font-size:10px;letter-spacing:6px;text-transform:uppercase;
+  color:var(--gold);font-weight:500;margin-bottom:32px;
+  display:flex;align-items:center;gap:14px;
+  animation:fadeUp .8s ease both;
+}
+.hero-top-tag::before,.hero-top-tag::after{
+  content:'';width:40px;height:1px;background:var(--gold-border);
+}
+.hero-flame{
+  width:72px;height:72px;margin:0 auto 16px;
+  animation:flicker 2.5s ease-in-out infinite, fadeUp .8s .1s ease both;
+  filter:drop-shadow(0 4px 20px rgba(184,134,11,0.35));
+}
+@keyframes flicker{
+  0%,100%{transform:scaleY(1) scaleX(1)}
+  30%{transform:scaleY(1.05) scaleX(.97)}
+  60%{transform:scaleY(.97) scaleX(1.03)}
+}
+.hero-title{
+  font-family:'Bebas Neue',sans-serif;
+  font-size:clamp(80px,15vw,160px);
+  letter-spacing:10px;line-height:.9;
+  color:var(--charcoal);
+  animation:fadeUp .8s .2s ease both;
+  position:relative;z-index:1;
+}
+.hero-title span{
+  background:linear-gradient(135deg,var(--gold-light),var(--gold),#7A5800);
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;
+}
+.hero-divider{
+  display:flex;align-items:center;gap:16px;
+  margin:14px 0;
+  animation:fadeUp .8s .3s ease both;
+}
+.hero-divider span{
+  font-family:'Cormorant Garamond',serif;
+  font-size:13px;letter-spacing:5px;text-transform:uppercase;
+  color:var(--red);font-weight:600;
+}
+.hero-divider::before,.hero-divider::after{
+  content:'';flex:1;max-width:80px;height:1px;
+  background:linear-gradient(to right,transparent,var(--gold-border));
+}
+.hero-divider::after{
+  background:linear-gradient(to left,transparent,var(--gold-border));
+}
+.hero-desc{
+  max-width:540px;color:var(--smoke);font-size:16px;line-height:1.8;
+  margin:24px auto 40px;
+  animation:fadeUp .8s .4s ease both;
+  position:relative;z-index:1;
+}
+.hero-pills{
+  display:flex;flex-wrap:wrap;gap:12px;justify-content:center;
+  animation:fadeUp .8s .5s ease both;
+}
+.pill{
+  background:var(--white);border:1px solid var(--cream3);
+  box-shadow:0 2px 12px var(--shadow);
+  padding:9px 20px;border-radius:100px;
+  font-size:11px;letter-spacing:2px;text-transform:uppercase;
+  color:var(--gold);font-weight:600;
+}
+.scroll-cue{
+  position:absolute;bottom:36px;left:50%;transform:translateX(-50%);
+  display:flex;flex-direction:column;align-items:center;gap:8px;
+  animation:fadeUp .8s 1s ease both;
+}
+.scroll-cue-line{
+  width:1px;height:44px;
+  background:linear-gradient(to bottom,var(--gold),transparent);
+  animation:grow 2s ease-in-out infinite;
+}
+@keyframes grow{0%,100%{transform:scaleY(.5);opacity:.4}50%{transform:scaleY(1);opacity:1}}
+.scroll-cue span{font-size:9px;letter-spacing:3px;text-transform:uppercase;color:var(--mist)}
+@keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+
+/* ── SECTIONS ── */
+.section{
+  max-width:1120px;margin:0 auto;
+  padding:96px 40px;position:relative;z-index:1;
+}
+.section-eyebrow{
+  font-size:10px;letter-spacing:5px;text-transform:uppercase;
+  color:var(--gold);font-weight:600;margin-bottom:12px;
+  display:flex;align-items:center;gap:12px;
+}
+.section-eyebrow::after{
+  content:'';flex:1;height:1px;
+  background:linear-gradient(to right,var(--gold-border),transparent);
+}
+.section-title{
+  font-family:'Cormorant Garamond',serif;
+  font-size:clamp(36px,5vw,60px);
+  font-weight:700;line-height:1.1;
+  color:var(--charcoal);margin-bottom:52px;
+}
+.section-title em{
+  font-style:italic;color:var(--gold);
+}
+.section-divider{
+  height:1px;
+  background:linear-gradient(to right,transparent,var(--cream3),transparent);
+  margin:0;
+}
+
+/* ── OVERVIEW TABLE ── */
+.ov-grid{
+  display:grid;grid-template-columns:1fr 1fr;
+  border:1px solid var(--cream3);border-radius:12px;overflow:hidden;
+  box-shadow:0 8px 40px var(--shadow);
+}
+.ov-row{
+  display:contents;
+}
+.ov-cell{
+  padding:22px 28px;background:var(--white);
+  border-bottom:1px solid var(--cream3);
+  transition:background .2s;
+}
+.ov-cell:hover{background:var(--gold-pale)}
+.ov-cell:nth-child(odd){border-right:1px solid var(--cream3)}
+.ov-label{
+  font-size:9px;letter-spacing:3px;text-transform:uppercase;
+  color:var(--mist);font-weight:600;margin-bottom:7px;
+}
+.ov-val{font-size:14px;font-weight:500;color:var(--charcoal)}
+.ov-val.highlight{color:var(--gold);font-weight:600}
+
+/* ── TAGLINES ── */
+.tagline-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;
+}
+.tl-card{
+  background:var(--white);
+  border:1px solid var(--cream3);border-radius:12px;
+  padding:32px;position:relative;overflow:hidden;
+  box-shadow:0 4px 24px var(--shadow);
+  transition:transform .3s,box-shadow .3s,border-color .3s;
+}
+.tl-card:hover{transform:translateY(-6px);box-shadow:0 16px 48px var(--shadow-md);border-color:var(--gold-border)}
+.tl-card::before{
+  content:'';position:absolute;top:0;left:0;right:0;height:3px;
+  background:linear-gradient(to right,var(--gold),var(--gold-light));
+}
+.tl-num{font-size:9px;letter-spacing:3px;text-transform:uppercase;color:var(--mist);margin-bottom:14px;font-weight:600}
+.tl-quote{
+  font-family:'Cormorant Garamond',serif;
+  font-size:22px;font-weight:700;font-style:italic;
+  color:var(--charcoal);line-height:1.3;margin-bottom:12px;
+}
+.tl-desc{font-size:13px;color:var(--smoke);line-height:1.7}
+
+/* ── AUDIENCE ── */
+.aud-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
+.aud-card{
+  background:var(--white);border:1px solid var(--cream3);
+  border-radius:14px;padding:36px 30px;
+  box-shadow:0 4px 24px var(--shadow);
+  position:relative;overflow:hidden;
+  transition:transform .3s,box-shadow .3s;
+}
+.aud-card:hover{transform:translateY(-5px);box-shadow:0 20px 56px var(--shadow-md)}
+.aud-card-accent{
+  position:absolute;top:0;right:0;
+  width:80px;height:80px;border-radius:0 0 0 80px;
+  background:linear-gradient(135deg,var(--gold-pale),var(--cream2));
+}
+.aud-emoji{font-size:38px;display:block;margin-bottom:18px}
+.aud-name{
+  font-family:'Cormorant Garamond',serif;
+  font-size:24px;font-weight:700;color:var(--charcoal);margin-bottom:10px;
+}
+.aud-body{font-size:13px;color:var(--smoke);margin-bottom:18px;line-height:1.7}
+.aud-pitch{
+  font-size:13px;font-style:italic;color:var(--gold);
+  border-left:2px solid var(--gold-border);padding-left:14px;line-height:1.6;
+}
+
+/* ── SHOOT PLAN ── */
+.shoot-row{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-bottom:48px;
+}
+.shoot-card{
+  background:var(--white);border:1px solid var(--cream3);
+  border-radius:12px;padding:30px;
+  box-shadow:0 4px 24px var(--shadow);
+  transition:transform .3s,box-shadow .3s;
+}
+.shoot-card:hover{transform:translateY(-4px);box-shadow:0 16px 40px var(--shadow-md)}
+.shoot-big-num{
+  font-family:'Cormorant Garamond',serif;
+  font-size:64px;font-weight:700;line-height:1;
+  color:var(--cream3);margin-bottom:4px;
+}
+.shoot-ttl{
+  font-size:13px;font-weight:700;letter-spacing:2px;text-transform:uppercase;
+  color:var(--gold);margin-bottom:18px;
+}
+.shoot-ul{list-style:none}
+.shoot-ul li{
+  font-size:13px;color:var(--smoke);
+  padding:7px 0 7px 18px;position:relative;
+  border-bottom:1px solid var(--cream3);
+}
+.shoot-ul li:last-child{border-bottom:none}
+.shoot-ul li::before{content:'→';position:absolute;left:0;color:var(--gold-light)}
+
+/* ── REELS ── */
+.reel-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.reel-card{
+  background:var(--white);border:1px solid var(--cream3);border-radius:10px;
+  padding:22px 24px;display:flex;gap:18px;align-items:flex-start;
+  box-shadow:0 3px 16px var(--shadow);
+  transition:border-color .2s,transform .2s;
+}
+.reel-card:hover{border-color:var(--gold-border);transform:translateY(-3px)}
+.reel-n{
+  font-family:'Bebas Neue',sans-serif;font-size:38px;line-height:1;
+  color:var(--gold);min-width:38px;
+}
+.reel-info h4{font-size:14px;font-weight:600;color:var(--charcoal);margin-bottom:5px}
+.reel-info p{font-size:12px;color:var(--smoke)}
+
+/* ── DIGITAL CHANNELS ── */
+.ch-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.ch-card{
+  background:var(--white);border:1px solid var(--cream3);
+  border-radius:14px;padding:34px;
+  box-shadow:0 4px 24px var(--shadow);
+  transition:transform .3s,box-shadow .3s;
+}
+.ch-card:hover{transform:translateY(-4px);box-shadow:0 16px 40px var(--shadow-md)}
+.ch-header{display:flex;align-items:center;gap:14px;margin-bottom:22px}
+.ch-ico{
+  width:46px;height:46px;border-radius:50%;
+  background:var(--gold-pale);border:2px solid var(--gold-border);
+  display:flex;align-items:center;justify-content:center;
+  font-size:20px;flex-shrink:0;
+}
+.ch-name{
+  font-family:'Cormorant Garamond',serif;
+  font-size:26px;font-weight:700;color:var(--charcoal);
+}
+.ch-ul{list-style:none}
+.ch-ul li{
+  font-size:13px;color:var(--smoke);
+  padding:8px 0 8px 18px;position:relative;
+  border-bottom:1px solid var(--cream3);
+}
+.ch-ul li:last-child{border-bottom:none}
+.ch-ul li::before{content:'•';position:absolute;left:0;color:var(--gold)}
+
+/* ── PHASE CARDS ── */
+.phase-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.ph-card{
+  background:var(--white);border:1px solid var(--cream3);
+  border-radius:14px;padding:34px 30px;
+  box-shadow:0 4px 24px var(--shadow);
+  position:relative;overflow:hidden;
+  transition:transform .3s,box-shadow .3s;
+}
+.ph-card:hover{transform:translateY(-5px);box-shadow:0 16px 48px var(--shadow-md)}
+.ph-bar{position:absolute;top:0;left:0;right:0;height:4px}
+.ph-card.p1 .ph-bar{background:linear-gradient(to right,var(--gold),var(--gold-light))}
+.ph-card.p2 .ph-bar{background:linear-gradient(to right,var(--red),#C0392B)}
+.ph-card.p3 .ph-bar{background:linear-gradient(to right,var(--gold),var(--red))}
+.ph-label{font-size:9px;letter-spacing:3px;text-transform:uppercase;color:var(--mist);font-weight:600;margin-bottom:8px}
+.ph-title{
+  font-family:'Cormorant Garamond',serif;
+  font-size:28px;font-weight:700;color:var(--charcoal);margin-bottom:20px;
+}
+.ph-ul{list-style:none}
+.ph-ul li{
+  font-size:13px;color:var(--smoke);
+  padding:6px 0 6px 16px;position:relative;
+}
+.ph-ul li::before{content:'—';position:absolute;left:0;color:var(--gold)}
+
+/* ── TIMELINE ── */
+.tl-wrap{padding-left:48px;position:relative}
+.tl-wrap::before{
+  content:'';position:absolute;left:0;top:10px;bottom:10px;
+  width:1px;background:linear-gradient(to bottom,var(--gold-border),transparent);
+}
+.tl-item{position:relative;margin-bottom:32px}
+.tl-item::before{
+  content:'';position:absolute;left:-52px;top:7px;
+  width:10px;height:10px;border-radius:50%;
+  background:var(--gold);
+  box-shadow:0 0 0 4px var(--gold-pale),0 0 0 6px var(--gold-border);
+}
+.tl-month{
+  font-size:10px;letter-spacing:4px;text-transform:uppercase;
+  color:var(--gold);font-weight:700;margin-bottom:8px;
+}
+.tl-box{
+  background:var(--white);border:1px solid var(--cream3);
+  border-radius:10px;padding:20px 24px;
+  font-size:14px;color:var(--smoke);line-height:1.7;
+  box-shadow:0 3px 14px var(--shadow);
+}
+.tl-box strong{color:var(--charcoal);font-weight:600}
+
+/* ── BUDGET TABLE ── */
+.budget-wrap{
+  background:var(--white);border:1px solid var(--cream3);
+  border-radius:14px;overflow:hidden;
+  box-shadow:0 8px 40px var(--shadow);
+}
+table{width:100%;border-collapse:collapse}
+thead tr{background:var(--charcoal)}
+thead th{
+  padding:16px 24px;text-align:left;
+  font-family:'Bebas Neue',sans-serif;font-size:15px;letter-spacing:2px;
+  color:var(--gold-light);
+}
+tbody tr{border-bottom:1px solid var(--cream3);transition:background .2s}
+tbody tr:hover{background:var(--gold-pale)}
+tbody td{padding:14px 24px;font-size:14px;color:var(--smoke)}
+tbody td:first-child{color:var(--charcoal);font-weight:500}
+.tr-total{background:var(--gold-pale)!important;border-top:2px solid var(--gold-border)!important}
+.tr-total td{color:var(--gold)!important;font-weight:700!important;font-size:15px!important}
+
+/* ════════════════════════════════
+   ── PRICING PACKAGES ──
+═══════════════════════════════ */
+.pricing-section{
+  background:linear-gradient(160deg,var(--charcoal) 0%,#2D1A0A 100%);
+  padding:100px 0;position:relative;overflow:hidden;
+}
+.pricing-section::before{
+  content:'';position:absolute;inset:0;pointer-events:none;
+  background:
+    radial-gradient(ellipse 60% 60% at 25% 50%,rgba(184,134,11,0.15) 0%,transparent 70%),
+    radial-gradient(ellipse 50% 50% at 80% 30%,rgba(155,27,27,0.1) 0%,transparent 70%);
+}
+.pricing-inner{
+  max-width:1120px;margin:0 auto;padding:0 40px;
+  position:relative;z-index:1;
+}
+.pricing-eyebrow{
+  font-size:10px;letter-spacing:6px;text-transform:uppercase;
+  color:var(--gold-light);text-align:center;margin-bottom:14px;font-weight:600;
+}
+.pricing-title{
+  font-family:'Cormorant Garamond',serif;
+  font-size:clamp(38px,5vw,62px);font-weight:700;
+  color:var(--white);text-align:center;margin-bottom:18px;line-height:1.1;
+}
+.pricing-title em{font-style:italic;color:var(--gold-light)}
+.pricing-sub{
+  text-align:center;color:rgba(255,255,255,0.55);
+  font-size:15px;max-width:520px;margin:0 auto 64px;line-height:1.7;
+}
+.pkg-grid{
+  display:grid;grid-template-columns:1fr 1fr;gap:32px;
+  align-items:start;
+}
+
+/* ── STARTER PACKAGE ── */
+.pkg{
+  border-radius:20px;overflow:hidden;position:relative;
+}
+.pkg-starter{
+  background:rgba(255,255,255,0.05);
+  border:1px solid rgba(255,255,255,0.12);
+  backdrop-filter:blur(10px);
+}
+.pkg-pro{
+  background:linear-gradient(145deg,#FDF3D0 0%,#FFF8E1 50%,#FDF3D0 100%);
+  border:2px solid var(--gold-border);
+  box-shadow:0 0 0 1px rgba(184,134,11,0.2),0 32px 80px rgba(184,134,11,0.25),0 8px 32px rgba(0,0,0,0.3);
+  transform:scale(1.03);
+}
+.pkg-badge{
+  position:absolute;top:20px;right:20px;
+  font-size:9px;letter-spacing:3px;text-transform:uppercase;
+  font-weight:700;padding:6px 14px;border-radius:100px;
+}
+.pkg-starter .pkg-badge{
+  background:rgba(255,255,255,0.1);color:rgba(255,255,255,0.6);
+  border:1px solid rgba(255,255,255,0.15);
+}
+.pkg-pro .pkg-badge{
+  background:var(--charcoal);color:var(--gold-light);
+}
+
+.pkg-header{padding:40px 40px 32px}
+.pkg-starter .pkg-header{border-bottom:1px solid rgba(255,255,255,0.08)}
+.pkg-pro .pkg-header{border-bottom:2px solid var(--gold-border)}
+
+.pkg-icon{font-size:36px;margin-bottom:16px;display:block}
+.pkg-name{
+  font-family:'Cormorant Garamond',serif;
+  font-size:32px;font-weight:700;margin-bottom:6px;
+}
+.pkg-starter .pkg-name{color:var(--white)}
+.pkg-pro .pkg-name{color:var(--charcoal)}
+.pkg-tagline{font-size:13px;margin-bottom:28px}
+.pkg-starter .pkg-tagline{color:rgba(255,255,255,0.5)}
+.pkg-pro .pkg-tagline{color:var(--smoke)}
+
+.pkg-price-wrap{display:flex;align-items:baseline;gap:6px}
+.pkg-currency{
+  font-size:22px;font-weight:700;
+}
+.pkg-starter .pkg-currency{color:var(--gold-light)}
+.pkg-pro .pkg-currency{color:var(--gold)}
+.pkg-amount{
+  font-family:'Bebas Neue',sans-serif;
+  font-size:80px;line-height:1;letter-spacing:2px;
+}
+.pkg-starter .pkg-amount{color:var(--white)}
+.pkg-pro .pkg-amount{color:var(--charcoal)}
+.pkg-period{font-size:13px;margin-left:2px}
+.pkg-starter .pkg-period{color:rgba(255,255,255,0.4)}
+.pkg-pro .pkg-period{color:var(--mist)}
+
+.pkg-body{padding:32px 40px 40px}
+.pkg-section-label{
+  font-size:9px;letter-spacing:4px;text-transform:uppercase;
+  font-weight:700;margin-bottom:16px;
+}
+.pkg-starter .pkg-section-label{color:rgba(255,255,255,0.35)}
+.pkg-pro .pkg-section-label{color:var(--mist)}
+
+.pkg-features{list-style:none;margin-bottom:32px}
+.pkg-features li{
+  display:flex;align-items:flex-start;gap:12px;
+  padding:10px 0;position:relative;
+}
+.pkg-starter .pkg-features li{border-bottom:1px solid rgba(255,255,255,0.06)}
+.pkg-pro .pkg-features li{border-bottom:1px solid var(--cream3)}
+.pkg-features li:last-child{border-bottom:none!important}
+.feat-check{
+  width:20px;height:20px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  font-size:11px;flex-shrink:0;margin-top:1px;
+}
+.pkg-starter .feat-check{background:rgba(184,134,11,0.2);color:var(--gold-light)}
+.pkg-pro .feat-check{background:var(--gold);color:var(--charcoal)}
+.feat-text{font-size:14px}
+.pkg-starter .feat-text{color:rgba(255,255,255,0.8)}
+.pkg-pro .feat-text{color:var(--charcoal)}
+.feat-sub{font-size:12px;display:block;margin-top:2px}
+.pkg-starter .feat-sub{color:rgba(255,255,255,0.4)}
+.pkg-pro .feat-sub{color:var(--mist)}
+
+.pkg-deliverables{
+  background:rgba(255,255,255,0.04);
+  border:1px solid rgba(255,255,255,0.1);
+  border-radius:10px;padding:20px;margin-bottom:32px;
+}
+.pkg-pro .pkg-deliverables{
+  background:var(--gold-pale);
+  border-color:var(--gold-border);
+}
+.pkg-del-title{
+  font-size:9px;letter-spacing:3px;text-transform:uppercase;font-weight:700;
+  margin-bottom:14px;
+}
+.pkg-starter .pkg-del-title{color:rgba(255,255,255,0.4)}
+.pkg-pro .pkg-del-title{color:var(--gold)}
+.del-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.del-item{display:flex;align-items:center;gap:8px;font-size:13px}
+.pkg-starter .del-item{color:rgba(255,255,255,0.7)}
+.pkg-pro .del-item{color:var(--charcoal)}
+.del-dot{width:5px;height:5px;border-radius:50%;flex-shrink:0}
+.pkg-starter .del-dot{background:var(--gold-light)}
+.pkg-pro .del-dot{background:var(--gold)}
+
+.pkg-cta{
+  display:block;width:100%;padding:17px;
+  border-radius:10px;text-align:center;
+  font-size:13px;letter-spacing:3px;text-transform:uppercase;font-weight:700;
+  text-decoration:none;cursor:pointer;border:none;
+  transition:transform .2s,box-shadow .2s;
+}
+.pkg-cta:hover{transform:translateY(-2px)}
+.pkg-starter .pkg-cta{
+  background:rgba(255,255,255,0.1);color:var(--white);
+  border:1px solid rgba(255,255,255,0.2);
+}
+.pkg-starter .pkg-cta:hover{background:rgba(255,255,255,0.15);box-shadow:0 8px 24px rgba(255,255,255,0.1)}
+.pkg-pro .pkg-cta{
+  background:linear-gradient(135deg,var(--gold-light),var(--gold));color:var(--charcoal);
+}
+.pkg-pro .pkg-cta:hover{box-shadow:0 12px 36px rgba(184,134,11,0.4)}
+
+.pkg-guarantee{
+  text-align:center;margin-top:48px;
+  font-size:13px;color:rgba(255,255,255,0.4);
+}
+.pkg-guarantee strong{color:rgba(255,255,255,0.7)}
+
+/* ── COMPARE TABLE ── */
+.compare-wrap{
+  background:rgba(255,255,255,0.03);
+  border:1px solid rgba(255,255,255,0.1);
+  border-radius:14px;overflow:hidden;margin-top:56px;
+}
+.compare-title{
+  padding:20px 32px;border-bottom:1px solid rgba(255,255,255,0.08);
+  font-size:10px;letter-spacing:4px;text-transform:uppercase;
+  color:rgba(255,255,255,0.4);font-weight:600;
+}
+.cmp-table{width:100%;border-collapse:collapse}
+.cmp-table th{
+  padding:14px 24px;text-align:left;
+  font-size:10px;letter-spacing:2px;text-transform:uppercase;
+  color:rgba(255,255,255,0.4);font-weight:600;
+  border-bottom:1px solid rgba(255,255,255,0.08);
+}
+.cmp-table th:not(:first-child){text-align:center}
+.cmp-table td{
+  padding:14px 24px;font-size:13px;color:rgba(255,255,255,0.7);
+  border-bottom:1px solid rgba(255,255,255,0.05);
+}
+.cmp-table td:not(:first-child){text-align:center}
+.cmp-table tr:last-child td{border-bottom:none}
+.cmp-table tr:hover td{background:rgba(255,255,255,0.03)}
+.cmp-yes{color:#6DD67A;font-size:16px}
+.cmp-no{color:rgba(255,255,255,0.2);font-size:16px}
+.cmp-gold{color:var(--gold-light);font-weight:600}
+
+/* ── KEY MESSAGES ── */
+.msg-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;border-radius:14px;overflow:hidden;border:1px solid var(--cream3)}
+.msg-cell{
+  background:var(--white);padding:34px 28px;text-align:center;
+  transition:background .2s;
+}
+.msg-cell:hover{background:var(--gold-pale)}
+.msg-emoji{font-size:30px;display:block;margin-bottom:14px}
+.msg-head{
+  font-family:'Cormorant Garamond',serif;
+  font-size:20px;font-weight:700;color:var(--charcoal);margin-bottom:8px;
+}
+.msg-body-text{font-size:13px;color:var(--smoke);line-height:1.7}
+
+/* ── QUICK WINS ── */
+.qw-ul{list-style:none}
+.qw-item{
+  display:flex;gap:28px;align-items:flex-start;
+  padding:28px 0;border-bottom:1px solid var(--cream3);
+}
+.qw-item:last-child{border-bottom:none}
+.qw-n{
+  font-family:'Bebas Neue',sans-serif;font-size:56px;line-height:1;
+  color:var(--cream3);min-width:60px;
+}
+.qw-body h4{font-size:17px;font-weight:600;color:var(--charcoal);margin-bottom:6px}
+.qw-body p{font-size:14px;color:var(--smoke);line-height:1.7}
+.qw-tag{
+  display:inline-block;margin-top:10px;
+  font-size:9px;letter-spacing:3px;text-transform:uppercase;font-weight:700;
+  background:var(--gold-pale);color:var(--gold);
+  padding:5px 12px;border-radius:100px;border:1px solid var(--gold-border);
+}
+
+/* ── FOOTER ── */
+footer{
+  background:var(--charcoal);
+  padding:64px 24px;text-align:center;
+}
+.ft-flame{font-size:36px;display:block;margin-bottom:14px}
+.ft-logo{
+  font-family:'Bebas Neue',sans-serif;
+  font-size:42px;letter-spacing:10px;color:var(--gold-light);
+  display:block;margin-bottom:8px;
+}
+.ft-sub{font-size:11px;letter-spacing:4px;text-transform:uppercase;color:rgba(255,255,255,0.3)}
+
+/* ── RESPONSIVE ── */
+@media(max-width:860px){
+  .ov-grid{grid-template-columns:1fr}
+  .ov-cell:nth-child(odd){border-right:none}
+  .shoot-row{grid-template-columns:1fr}
+  .ch-grid{grid-template-columns:1fr}
+  .phase-grid{grid-template-columns:1fr}
+  .msg-grid{grid-template-columns:1fr}
+  .pkg-grid{grid-template-columns:1fr}
+  .pkg-pro{transform:none}
+  .del-grid{grid-template-columns:1fr}
+  nav{padding:0 16px}
+  .section{padding:64px 20px}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-brand">
+    <div>
+      <span class="nav-brand-name">BLACK GOLD</span>
+      <span class="nav-brand-sub">Premium BBQ Charcoal</span>
+    </div>
+  </div>
+  <a href="#brand">Brand</a>
+  <a href="#positioning">Positioning</a>
+  <a href="#audience">Audience</a>
+  <a href="#shoot">Shoot Plan</a>
+  <a href="#digital">Digital</a>
+  <a href="#distribution">Distribution</a>
+  <a href="#pricing">Pricing</a>
+  <a href="#timeline">Timeline</a>
+  <a href="#budget">Budget</a>
+  <a href="#quickwins">Quick Wins</a>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-ornament">BG</div>
+  <p class="hero-top-tag">Complete Marketing Plan 2025 — 2026</p>
+  <svg class="hero-flame" viewBox="0 0 64 80" fill="none">
+    <path d="M32 4C32 4 46 22 46 36C46 46 40 53 32 55C24 53 18 46 18 36C18 22 32 4 32 4Z" fill="url(#hg1)"/>
+    <path d="M32 26C32 26 41 37 41 46C41 54 37 59 32 61C27 59 23 54 23 46C23 37 32 26 32 26Z" fill="url(#hg2)"/>
+    <path d="M32 44C32 44 35 49 35 54C35 58 33.5 61 32 63C30.5 61 29 58 29 54C29 49 32 44 32 44Z" fill="white" opacity=".9"/>
+    <defs>
+      <linearGradient id="hg1" x1="32" y1="4" x2="32" y2="55" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#F5C842"/><stop offset="1" stop-color="#B8860B"/>
+      </linearGradient>
+      <linearGradient id="hg2" x1="32" y1="26" x2="32" y2="61" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#FF7A2E"/><stop offset="1" stop-color="#9B1B1B"/>
+      </linearGradient>
+    </defs>
+  </svg>
+  <h1 class="hero-title"><span>Black</span> Gold</h1>
+  <div class="hero-divider"><span>Premium BBQ Charcoal</span></div>
+  <p class="hero-desc">Udaipur ka pehla premium packaged charcoal brand. Yeh complete go-to-market strategy hai — local launch se lekar pan-India expansion tak.</p>
+  <div class="hero-pills">
+    <span class="pill">Made in India</span>
+    <span class="pill">Indian Hardwood</span>
+    <span class="pill">2 kg · 5 kg Packs</span>
+    <span class="pill">Udaipur, Rajasthan</span>
+    <span class="pill">Low Smoke · Long Lasting</span>
+  </div>
+  <div class="scroll-cue">
+    <div class="scroll-cue-line"></div>
+    <span>Scroll</span>
+  </div>
+</div>
+
+<!-- ── 01 BRAND ── -->
+<section class="section" id="brand">
+  <p class="section-eyebrow">01 — Brand Overview</p>
+  <h2 class="section-title">The Brand at <em>a Glance</em></h2>
+  <div class="ov-grid">
+    <div class="ov-cell"><div class="ov-label">Brand Name</div><div class="ov-val highlight">Black Gold Premium BBQ Charcoal</div></div>
+    <div class="ov-cell"><div class="ov-label">Product Type</div><div class="ov-val">Premium BBQ / Grilling Charcoal</div></div>
+    <div class="ov-cell"><div class="ov-label">Pack Sizes</div><div class="ov-val">2 kg &amp; 5 kg</div></div>
+    <div class="ov-cell"><div class="ov-label">Key Features</div><div class="ov-val">Low Smoke · Easy Ignition · Long Lasting</div></div>
+    <div class="ov-cell"><div class="ov-label">Raw Material</div><div class="ov-val">Indian Hardwood</div></div>
+    <div class="ov-cell"><div class="ov-label">Origin</div><div class="ov-val">Made in India — Udaipur, Rajasthan</div></div>
+    <div class="ov-cell"><div class="ov-label">Distribution Model</div><div class="ov-val">B2B Distributor / Retail Partner</div></div>
+    <div class="ov-cell"><div class="ov-label">Expansion Roadmap</div><div class="ov-val">Udaipur → Rajasthan → Pan India</div></div>
+  </div>
+</section>
+<div class="section-divider"></div>
+
+<!-- ── 02 POSITIONING ── -->
+<section class="section" id="positioning">
+  <p class="section-eyebrow">02 — Positioning</p>
+  <h2 class="section-title">Brand <em>Taglines</em></h2>
+  <div class="tagline-grid">
+    <div class="tl-card"><div class="tl-num">Option 01</div><div class="tl-quote">"Jalo Asli Andaaz Se"</div><div class="tl-desc">Hinglish — powerful local connect, emotional resonance for Rajasthan market</div></div>
+    <div class="tl-card"><div class="tl-num">Option 02</div><div class="tl-quote">"Craft the Flame, Own the Grill"</div><div class="tl-desc">Premium English — works for hotels, resorts &amp; upscale restaurant segment</div></div>
+    <div class="tl-card"><div class="tl-num">Option 03</div><div class="tl-quote">"Pure Hardwood. Pure Taste."</div><div class="tl-desc">Product-benefit focused — builds trust, communicates quality simply &amp; clearly</div></div>
+    <div class="tl-card"><div class="tl-num">Option 04</div><div class="tl-quote">"India Ka Premium Koyla"</div><div class="tl-desc">Made-in-India pride — rides the Vocal for Local movement powerfully</div></div>
+  </div>
+</section>
+<div class="section-divider"></div>
+
+<!-- ── 03 AUDIENCE ── -->
+<section class="section" id="audience">
+  <p class="section-eyebrow">03 — Target Audience</p>
+  <h2 class="section-title">Who We <em>Sell To</em></h2>
+  <div class="aud-grid">
+    <div class="aud-card"><div class="aud-card-accent"></div><span class="aud-emoji">🍖</span><div class="aud-name">Restaurants &amp; Dhabas</div><div class="aud-body">Tandoor restaurants, BBQ dhabas, kebab shops, chicken grilling stalls — the backbone of B2B volume in Udaipur.</div><div class="aud-pitch">"Low smoke = better taste + healthier kitchen for your staff"</div></div>
+    <div class="aud-card"><div class="aud-card-accent"></div><span class="aud-emoji">🏨</span><div class="aud-name">Hotels &amp; Resorts</div><div class="aud-body">Udaipur is a top tourist destination — 5-star to heritage hotels do live BBQ for guests regularly at premium events.</div><div class="aud-pitch">"A premium brand they can proudly show at live BBQ counters"</div></div>
+    <div class="aud-card"><div class="aud-card-accent"></div><span class="aud-emoji">🎪</span><div class="aud-name">Caterers &amp; Events</div><div class="aud-body">Weddings, corporate events, poolside BBQ — high volume repeat buyers needing bulk reliable supply fast.</div><div class="aud-pitch">"Distributor pricing + quick delivery + bulk pack availability"</div></div>
+    <div class="aud-card"><div class="aud-card-accent"></div><span class="aud-emoji">🏡</span><div class="aud-name">Home Grillers</div><div class="aud-body">Growing segment in Tier 2 cities — weekend families, campers, college students. 2kg is the perfect impulse buy.</div><div class="aud-pitch">"Retail shelf + Instagram pull = direct consumer demand"</div></div>
+  </div>
+</section>
+<div class="section-divider"></div>
+
+<!-- ── 04 SHOOT PLAN ── -->
+<section class="section" id="shoot">
+  <p class="section-eyebrow">04 — Content Creation</p>
+  <h2 class="section-title">Udaipur <em>Shoot Plan</em></h2>
+  <p style="color:var(--smoke);margin-bottom:40px;max-width:580px;font-size:15px;line-height:1.8">Aap Udaipur mein locally shoot kar sakte ho — neeche har angle ke liye complete blueprint hai brand story build karne ke liye.</p>
+  <div class="shoot-row">
+    <div class="shoot-card"><div class="shoot-big-num">01</div><div class="shoot-ttl">Product Hero Shots</div><ul class="shoot-ul"><li>Black backdrop + glowing embers behind packet</li><li>2kg vs 5kg bags styled like luxury product</li><li>Close up of charcoal — raw texture &amp; quality</li><li>"Tear to Burn" — hand tearing, fire starts instantly</li><li>Top-down flat lay with grill tools &amp; coal</li></ul></div>
+    <div class="shoot-card"><div class="shoot-big-num">02</div><div class="shoot-ttl">Lifestyle / BBQ Culture</div><ul class="shoot-ul"><li>Friends grilling at Udaipur golden hour sunset</li><li>Family BBQ on terrace — weekend aspirational feel</li><li>Chef / dhaba owner using Black Gold — trust visual</li><li>Hands with tongs over glowing coals — dramatic</li><li>Smoke + flame swirl — cinematic background</li></ul></div>
+    <div class="shoot-card"><div class="shoot-big-num">03</div><div class="shoot-ttl">Product In Use</div><ul class="shoot-ul"><li>Coal poured from bag into grill — slow motion</li><li>Ignition sequence — show speed &amp; ease</li><li>Comparison: generic smoky coal vs Black Gold</li><li>Kebabs / tikkas sizzling — food drives engagement</li><li>Ash comparison — show cleaner residue after burn</li></ul></div>
+  </div>
+  <h3 style="font-family:'Cormorant Garamond',serif;font-size:28px;font-weight:700;color:var(--charcoal);margin-bottom:24px">🎬 Reel Ideas <em style="color:var(--gold);font-style:italic">(15–30 sec)</em></h3>
+  <div class="reel-grid">
+    <div class="reel-card"><div class="reel-n">01</div><div class="reel-info"><h4>"Sirf 30 second mein jal jaata hai"</h4><p>Speed ignition challenge — clock on screen, dramatic reveal</p></div></div>
+    <div class="reel-card"><div class="reel-n">02</div><div class="reel-info"><h4>Before / After Comparison</h4><p>Generic smoky coal vs Black Gold clean blue flame burn</p></div></div>
+    <div class="reel-card"><div class="reel-n">03</div><div class="reel-info"><h4>Chef's POV — Unbox to Grill</h4><p>Seamless single cut: open pack → ignite → grill → serve</p></div></div>
+    <div class="reel-card"><div class="reel-n">04</div><div class="reel-info"><h4>Udaipur Sunset BBQ</h4><p>Aspirational lifestyle reel with friends — maximum shareability</p></div></div>
+    <div class="reel-card"><div class="reel-n">05</div><div class="reel-info"><h4>"Kya farak padta hai?"</h4><p>Real taste test reaction — raw, genuine, relatable</p></div></div>
+    <div class="reel-card"><div class="reel-n">06</div><div class="reel-info"><h4>Restaurant Owner Testimonial</h4><p>B2B trust builder — honest review from a Udaipur dhaba owner</p></div></div>
+  </div>
+</section>
+<div class="section-divider"></div>
+
+<!-- ── 05 DIGITAL ── -->
+<section class="section" id="digital">
+  <p class="section-eyebrow">05 — Digital Strategy</p>
+  <h2 class="section-title">Digital <em>Marketing Plan</em></h2>
+  <div class="ch-grid">
+    <div class="ch-card"><div class="ch-header"><div class="ch-ico">📸</div><div class="ch-name">Instagram</div></div><ul class="ch-ul"><li>Handle: @blackgoldcharcoal or @blackgoldbbq.india</li><li>Post 4–5x per week — product, lifestyle, tips, BTS</li><li>Reels are priority #1 — algorithm heavily favors them</li><li>Hashtags: #BlackGoldBBQ #IndianBBQ #UdaipurFood #MadeInIndia</li><li>Collab with Udaipur food bloggers &amp; restaurant pages</li><li>Story polls &amp; Q&amp;A to drive daily engagement</li></ul></div>
+    <div class="ch-card"><div class="ch-header"><div class="ch-ico">💬</div><div class="ch-name">WhatsApp Business</div></div><ul class="ch-ul"><li>Set up catalog with 2kg / 5kg pack photos + pricing</li><li>Broadcast list for restaurant owners and distributors</li><li>Weekly price updates, stock alerts &amp; special offers</li><li>WhatsApp Status for daily content — zero cost, huge reach</li><li>Quick reply templates for common B2B inquiries</li></ul></div>
+    <div class="ch-card"><div class="ch-header"><div class="ch-ico">🗺️</div><div class="ch-name">Google My Business</div></div><ul class="ch-ul"><li>Register as local business in Udaipur — completely free</li><li>Add product photos, description, WhatsApp contact</li><li>Shows when people search "BBQ charcoal Udaipur"</li><li>Encourage first buyers to leave 5-star reviews</li><li>Post regular updates — new stock, offers, events</li></ul></div>
+    <div class="ch-card"><div class="ch-header"><div class="ch-ico">📣</div><div class="ch-name">Meta Ads</div></div><ul class="ch-ul"><li>Hyper-local ads — Udaipur + 50km radius targeting</li><li>Target: Restaurant owners, caterers, BBQ fans 25–50</li><li>Start at ₹200–300/day test budget, scale what works</li><li>Formats: short video, product carousel, testimonial</li><li>Retarget website visitors once D2C site is live</li></ul></div>
+  </div>
+</section>
+<div class="section-divider"></div>
+
+<!-- ── 06 DISTRIBUTION ── -->
+<section class="section" id="distribution">
+  <p class="section-eyebrow">06 — Distribution</p>
+  <h2 class="section-title">B2B <em>Distribution Roadmap</em></h2>
+  <div class="phase-grid">
+    <div class="ph-card p1"><div class="ph-bar"></div><div class="ph-label">Phase 01 · Months 1–3</div><div class="ph-title">Udaipur City</div><ul class="ph-ul"><li>Map top 50 BBQ restaurants &amp; dhabas</li><li>Personal visit with free 500g sample + flyer</li><li>First order at trial discount rate</li><li>Set up 3–5 area distributors</li><li>Old City, Hiran Magri, Sector zones</li></ul></div>
+    <div class="ph-card p2"><div class="ph-bar"></div><div class="ph-label">Phase 02 · Months 4–8</div><div class="ph-title">Rajasthan</div><ul class="ph-ul"><li>Jaipur, Jodhpur, Kota, Ajmer</li><li>Strong restaurant culture in all cities</li><li>Food &amp; hospitality expos in Jaipur</li><li>Regional HORECA distributor tie-ups</li><li>Hotel chain partnerships begin</li></ul></div>
+    <div class="ph-card p3"><div class="ph-bar"></div><div class="ph-label">Phase 03 · Months 9–12</div><div class="ph-title">Pan India + Ecom</div><ul class="ph-ul"><li>Amazon.in &amp; Flipkart listing live</li><li>Zepto / Blinkit 2kg impulse retail</li><li>Own D2C website with WhatsApp orders</li><li>Metro city distribution push</li><li>Gulf export market exploration</li></ul></div>
+  </div>
+</section>
+<div class="section-divider"></div>
+
+<!-- ══════════════════════════
+     ── 07 PRICING PACKAGES ──
+══════════════════════════ -->
+<div class="pricing-section" id="pricing">
+  <div class="pricing-inner">
+    <p class="pricing-eyebrow">07 — Marketing Packages</p>
+    <h2 class="pricing-title">Choose Your <em>Growth Plan</em></h2>
+    <p class="pricing-sub">Dono packages specifically designed kiye hain Black Gold ke liye — local Udaipur launch se lekar aggressive expansion tak.</p>
+
+    <div class="pkg-grid">
+
+      <!-- STARTER ₹20,000 -->
+      <div class="pkg pkg-starter">
+        <span class="pkg-badge">Starter</span>
+        <div class="pkg-header">
+          <span class="pkg-icon">🚀</span>
+          <div class="pkg-name">Launch Package</div>
+          <div class="pkg-tagline">Udaipur city mein brand launch karne ke liye perfect starting point</div>
+          <div class="pkg-price-wrap">
+            <span class="pkg-currency">₹</span>
+            <span class="pkg-amount">25,000</span>
+            <span class="pkg-period">/ month</span>
+          </div>
+        </div>
+        <div class="pkg-body">
+          <div class="pkg-section-label">What's Included</div>
+          <ul class="pkg-features">
+            <li><div class="feat-check">✓</div><div><span class="feat-text">1 Professional Photo Shoot</span><span class="feat-sub">Product hero shots + 1 lifestyle concept</span></div></li>
+            <li><div class="feat-check">✓</div><div><span class="feat-text">8 Instagram Posts / Month</span><span class="feat-sub">Designed, captioned &amp; scheduled</span></div></li>
+            <li><div class="feat-check">✓</div><div><span class="feat-text">4 Reels / Month</span><span class="feat-sub">Scripted, shot &amp; edited — ready to post</span></div></li>
+            <li><div class="feat-check">✓</div><div><span class="feat-text">Meta Ads — ₹4,000 Budget</span><span class="feat-sub">Udaipur hyper-local targeting setup</span></div></li>
+            <li><div class="feat-check">✓</div><div><span class="feat-text">WhatsApp Business Setup</span><span class="feat-sub">Catalog, broadcast list &amp; quick replies</span></div></li>
+            <li><div class="feat-check">✓</div><div><span class="feat-text">Google My Business Setup</span><span class="feat-sub">Profile + first 10 review collection</span></div></li>
+            <li><div class="feat-check">✓</div><div><span class="feat-text">B2B Sample Kit Design</span><span class="feat-sub">Flyer + price list for restaurant visits</span></div></li>
+            <li><div class="feat-check">✓</div><div><span class="feat-text">Monthly Report</span><span class="feat-sub">Reach, engagement &amp; lead tracking</span></div></li>
+          </ul>
+
+          <div class="pkg-deliverables">
+            <div class="pkg-del-title">Monthly Deliverables</div>
+            <div class="del-grid">
+              <div class="del-item"><div class="del-dot"></div>8 Feed Posts</div>
+              <div class="del-item"><div class="del-dot"></div>4 Reels</div>
+              <div class="del-item"><div class="del-dot"></div>1 Photo Shoot</div>
+              <div class="del-item"><div class="del-dot"></div>Ad Creatives x3</div>
+              <div class="del-item"><div class="del-dot"></div>WhatsApp Content</div>
+              <div class="del-item"><div class="del-dot"></div>Analytics Report</div>
+            </div>
+          </div>
+
+          <button class="pkg-cta">Get Started — ₹25,000/mo</button>
+        </div>
+      </div>
+
+      <!-- PRO ₹40,000 -->
+      <div class="pkg pkg-pro">
+        <span class="pkg-badge">⭐ Most Popular</span>
+        <div class="pkg-header">
+          <span class="pkg-icon">🔥</span>
+          <div class="pkg-name">Growth Package</div>
+          <div class="pkg-tagline">Aggressive growth — Udaipur dominate karke Rajasthan tak reach karo</div>
+          <div class="pkg-price-wrap">
+            <span class="pkg-currency">₹</span>
+            <span class="pkg-amount">45,000</span>
+            <span class="pkg-period">/ month</span>
+          </div>
+        </div>
+        <div class="pkg-body">
+          <div class="pkg-section-label">Everything in Launch, Plus:</div>
+          <ul class="pkg-features">
+            <li><div class="feat-check">✓</div><div><span class="feat-text">2 Full Production Shoots / Month</span><span class="feat-sub">Product + lifestyle + food sizzle shots</span></div></li>
+            <li><div class="feat-check">✓</div><div><span class="feat-text">16 Instagram Posts / Month</span><span class="feat-sub">Daily content — feed + stories + highlights</span></div></li>
+            <li><div class="feat-check">✓</div><div><span class="feat-text">8 Reels + 2 YouTube Shorts</span><span class="feat-sub">High-production reels + YouTube presence built</span></div></li>
+            <li><div class="feat-check">✓</div><div><span class="feat-text">Meta Ads — ₹8,000 Budget</span><span class="feat-sub">Udaipur + Jaipur + Jodhpur targeting</span></div></li>
+            <li><div class="feat-check">✓</div><div><span class="feat-text">1 Udaipur Food Influencer Collab</span><span class="feat-sub">Paid collaboration with local food creator</span></div></li>
+            <li><div class="feat-check">✓</div><div><span class="feat-text">D2C Landing Page</span><span class="feat-sub">1-page website with WhatsApp order CTA</span></div></li>
+            <li><div class="feat-check">✓</div><div><span class="feat-text">Restaurant Outreach Campaign</span><span class="feat-sub">Personal visits to 20 Udaipur restaurants/month</span></div></li>
+            <li><div class="feat-check">✓</div><div><span class="feat-text">Amazon / Flipkart Listing Setup</span><span class="feat-sub">E-commerce presence established in Month 1</span></div></li>
+            <li><div class="feat-check">✓</div><div><span class="feat-text">Weekly Strategy Calls</span><span class="feat-sub">Performance review + campaign adjustments</span></div></li>
+            <li><div class="feat-check">✓</div><div><span class="feat-text">Competitor Monitoring Report</span><span class="feat-sub">Monthly analysis of market &amp; competition</span></div></li>
+          </ul>
+
+          <div class="pkg-deliverables">
+            <div class="pkg-del-title">Monthly Deliverables</div>
+            <div class="del-grid">
+              <div class="del-item"><div class="del-dot"></div>16 Feed Posts</div>
+              <div class="del-item"><div class="del-dot"></div>8 Reels + 2 Shorts</div>
+              <div class="del-item"><div class="del-dot"></div>2 Full Shoots</div>
+              <div class="del-item"><div class="del-dot"></div>Ad Creatives x8</div>
+              <div class="del-item"><div class="del-dot"></div>1 Influencer Post</div>
+              <div class="del-item"><div class="del-dot"></div>Landing Page</div>
+              <div class="del-item"><div class="del-dot"></div>20 B2B Visits</div>
+              <div class="del-item"><div class="del-dot"></div>Weekly Reports</div>
+            </div>
+          </div>
+
+          <button class="pkg-cta">Scale Now — ₹45,000/mo</button>
+        </div>
+      </div>
+
+    </div><!-- /pkg-grid -->
+
+    <p class="pkg-guarantee">🛡️ <strong>Transparency Guarantee</strong> — Ad spend is separate from service fee. You always see exactly where every rupee goes.</p>
+
+    <!-- COMPARE TABLE -->
+    <div class="compare-wrap">
+      <div class="compare-title">Package Comparison</div>
+      <table class="cmp-table">
+        <thead>
+          <tr>
+            <th>Feature</th>
+            <th>Launch ₹25k</th>
+            <th>Growth ₹45k</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Instagram Posts / Month</td><td class="cmp-gold">8</td><td class="cmp-gold">16</td></tr>
+          <tr><td>Reels / Month</td><td class="cmp-gold">4</td><td class="cmp-gold">8 + 2 Shorts</td></tr>
+          <tr><td>Photo Shoots / Month</td><td class="cmp-gold">1</td><td class="cmp-gold">2 Full Production</td></tr>
+          <tr><td>Meta Ads Budget Included</td><td class="cmp-gold">₹4,000</td><td class="cmp-gold">₹8,000</td></tr>
+          <tr><td>WhatsApp Business Setup</td><td><span class="cmp-yes">✓</span></td><td><span class="cmp-yes">✓</span></td></tr>
+          <tr><td>Google My Business</td><td><span class="cmp-yes">✓</span></td><td><span class="cmp-yes">✓</span></td></tr>
+          <tr><td>Influencer Collaboration</td><td><span class="cmp-no">—</span></td><td><span class="cmp-yes">✓</span></td></tr>
+          <tr><td>D2C Landing Page</td><td><span class="cmp-no">—</span></td><td><span class="cmp-yes">✓</span></td></tr>
+          <tr><td>Amazon / Flipkart Listing</td><td><span class="cmp-no">—</span></td><td><span class="cmp-yes">✓</span></td></tr>
+          <tr><td>Restaurant B2B Outreach</td><td><span class="cmp-no">—</span></td><td class="cmp-gold">20 visits/month</td></tr>
+          <tr><td>Reporting Frequency</td><td class="cmp-gold">Monthly</td><td class="cmp-gold">Weekly</td></tr>
+          <tr><td>Geographic Targeting</td><td class="cmp-gold">Udaipur only</td><td class="cmp-gold">Udaipur + Jaipur + Jodhpur</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<!-- ── 08 TIMELINE ── -->
+<section class="section" id="timeline">
+  <p class="section-eyebrow">08 — Calendar</p>
+  <h2 class="section-title">6-Month <em>Activity Calendar</em></h2>
+  <div class="tl-wrap">
+    <div class="tl-item"><div class="tl-month">Month 01 — Launch</div><div class="tl-box"><strong>Brand launch:</strong> Instagram + WhatsApp Business set up. First hero product shoot done. Post 3x/week. Personally visit 10 Udaipur restaurants with free samples. Google My Business registered and live.</div></div>
+    <div class="tl-item"><div class="tl-month">Month 02 — Build Presence</div><div class="tl-box"><strong>Content machine starts:</strong> 5 Reels published. First Meta ad live at ₹300/day. Google Business getting first reviews. 30+ restaurants contacted with B2B pitch. First distributor conversations started.</div></div>
+    <div class="tl-item"><div class="tl-month">Month 03 — First Traction</div><div class="tl-box"><strong>Social proof:</strong> Testimonial video from 1 restaurant owner published. 50 B2B leads in active pipeline. 2–3 distributor tie-ups finalized. Analyze best-performing content and double down on it.</div></div>
+    <div class="tl-item"><div class="tl-month">Month 04 — Summer Push</div><div class="tl-box"><strong>Peak BBQ season:</strong> "Summer Grilling Season" campaign. Influencer collab with Udaipur food blogger. Increase ad budget to ₹600/day. Hotel &amp; resort outreach begins for live BBQ event partnerships.</div></div>
+    <div class="tl-item"><div class="tl-month">Month 05 — Expand</div><div class="tl-box"><strong>Rajasthan push:</strong> Jaipur and Jodhpur outreach begins. Amazon.in listing goes live. Retail shelf presence in 5+ Udaipur stores. Website landing page launched with WhatsApp order CTA.</div></div>
+    <div class="tl-item"><div class="tl-month">Month 06 — Scale</div><div class="tl-box"><strong>Review &amp; optimize:</strong> Full analytics audit — best channels, content, customers. Double budget on what's working. D2C website with full product catalog. Year 2 expansion strategy planning begins.</div></div>
+  </div>
+</section>
+<div class="section-divider"></div>
+
+<!-- ── 09 BUDGET ── -->
+<section class="section" id="budget">
+  <p class="section-eyebrow">09 — Investment</p>
+  <h2 class="section-title">Monthly <em>Budget Breakdown</em></h2>
+  <div class="budget-wrap">
+    <table>
+      <thead><tr><th>Activity</th><th>Estimated Cost</th><th>Notes</th></tr></thead>
+      <tbody>
+        <tr><td>Content Shoot (Photo + Video)</td><td>₹3,000 – ₹8,000</td><td>Monthly shoot, done locally in Udaipur</td></tr>
+        <tr><td>Instagram / Meta Ads</td><td>₹4,000 – ₹8,000</td><td>Start at ₹200/day, scale as results come in</td></tr>
+        <tr><td>Sample Distribution (B2B)</td><td>₹2,000 – ₹4,000</td><td>500g sample packs for restaurant visits</td></tr>
+        <tr><td>Packaging Flyers / Brochures</td><td>₹1,500 – ₹3,000</td><td>One-pager for B2B outreach, printed locally</td></tr>
+        <tr><td>Influencer / Food Blogger Collab</td><td>₹3,000 – ₹5,000</td><td>1 Udaipur food blogger per month</td></tr>
+        <tr><td>Website (One-time, Year 1)</td><td>₹10,000 – ₹20,000</td><td>Simple D2C site with WhatsApp CTA</td></tr>
+        <tr class="tr-total"><td>💰 Total Monthly (approx.)</td><td>₹15,500 – ₹35,000</td><td>Scales with revenue growth</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+<div class="section-divider"></div>
+
+<!-- ── 10 KEY MESSAGES ── -->
+<section class="section">
+  <p class="section-eyebrow">10 — Messaging</p>
+  <h2 class="section-title">Key Brand <em>Messages</em></h2>
+  <div class="msg-grid">
+    <div class="msg-cell"><span class="msg-emoji">🪵</span><div class="msg-head">Indian Hardwood</div><div class="msg-body-text">Quality raw material — not cheap substitute. Communicates craftsmanship and premium origin.</div></div>
+    <div class="msg-cell"><span class="msg-emoji">💨</span><div class="msg-head">Low Smoke</div><div class="msg-body-text">Professional &amp; health-conscious restaurants will love this — clear differentiator from generic coal.</div></div>
+    <div class="msg-cell"><span class="msg-emoji">🔥</span><div class="msg-head">Easy Ignition</div><div class="msg-body-text">No hassle, saves time and money on startup. Works for both dhabas and home grillers equally.</div></div>
+    <div class="msg-cell"><span class="msg-emoji">⏱️</span><div class="msg-head">Long Lasting</div><div class="msg-body-text">More burns per kg = better value. Strong ROI argument for B2B buyers purchasing at scale.</div></div>
+    <div class="msg-cell"><span class="msg-emoji">🇮🇳</span><div class="msg-head">Made in India</div><div class="msg-body-text">Proud local brand — rides the Vocal for Local movement. Resonates deeply in Rajasthan market.</div></div>
+    <div class="msg-cell"><span class="msg-emoji">✂️</span><div class="msg-head">Tear to Burn</div><div class="msg-body-text">Simple, effortless, modern. A memorable product moment that defines the entire user experience.</div></div>
+  </div>
+</section>
+<div class="section-divider"></div>
+
+<!-- ── 11 QUICK WINS ── -->
+<section class="section" id="quickwins">
+  <p class="section-eyebrow">11 — Action Plan</p>
+  <h2 class="section-title">Quick Wins — <em>Start This Week</em></h2>
+  <ul class="qw-ul">
+    <div class="qw-item"><div class="qw-n">01</div><div class="qw-body"><h4>Instagram + WhatsApp Business Accounts Banao — Aaj</h4><p>Aapki packaging aur logo already premium hai. Brand ko sirf ek digital ghar chahiye. Dono accounts 1 ghante mein setup ho jaate hain — yeh sabse zaroori pehla kadam hai.</p><span class="qw-tag">⚡ Day 1</span></div></div>
+    <div class="qw-item"><div class="qw-n">02</div><div class="qw-body"><h4>Pehla Photo Shoot Is Weekend Plan Karo</h4><p>Product on black background + fire background = instant premium content. Posting shuru karne se pehle minimum 10 acche photos chahiye. Phone se bhi kaam chalega agar light sahi ho.</p><span class="qw-tag">⚡ This Weekend</span></div></div>
+    <div class="qw-item"><div class="qw-n">03</div><div class="qw-body"><h4>20 Restaurants List Karo Free Sample Ke Liye</h4><p>Udaipur ke top BBQ / kebab / tandoor restaurants map karo. Ek chhota sample bag + 1-page flyer with pricing ready karo. Personal visits cold calls se 10x better convert karte hain.</p><span class="qw-tag">⚡ Week 1</span></div></div>
+    <div class="qw-item"><div class="qw-n">04</div><div class="qw-body"><h4>Google My Business Register Karo (Free Hai)</h4><p>"BBQ charcoal Udaipur" search karo — agar tum wahan nahi ho, online buyers ke liye exist hi nahi karte. Setup mein 15 minute lagte hain aur immediately kaam karna shuru kar deta hai.</p><span class="qw-tag">⚡ Week 1</span></div></div>
+    <div class="qw-item"><div class="qw-n">05</div><div class="qw-body"><h4>Pehla Reel Shoot Karo — Ignition Speed Test</h4><p>Simple, raw, real. Coal grill mein daalo, screen pe timer start karo, 30 second mein jalte dikhao. Koi fancy equipment nahi chahiye. Is type ka content bahut accha perform karta hai.</p><span class="qw-tag">⚡ Week 1</span></div></div>
+  </ul>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <span class="ft-flame">🔥</span>
+  <span class="ft-logo">BLACK GOLD</span>
+  <p class="ft-sub">Premium BBQ Charcoal · Made in India · Udaipur, Rajasthan</p>
+  <p style="margin-top:12px;color:rgba(255,255,255,0.2);font-size:12px">Marketing Plan 2025 — 2026</p>
+</footer>
+
+</body>
+</html>
